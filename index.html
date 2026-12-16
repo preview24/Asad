@@ -228,6 +228,16 @@ section{
 .col{
 	width: calc(50% - 30px);
 }
+.col3 {
+	width: calc(33.33% - 30px);
+}
+.row .col1{
+	width: 100%;
+}
+
+.row.wrap{
+	flex-wrap: wrap;
+}
 p{
 	margin-bottom: 10px;
 }
@@ -460,22 +470,6 @@ section {
 				<iframe style="margin-bottom:20px" width="560" height="315" src="https://www.youtube.com/embed/zRqWgsD0t5A?si=MtC02HzPnUMGRO16" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 			</div>
 		</div>
-		<div>
-			<h4 data-ani="fade-up" style="margin: 20px 0;">পুরাতুন ইলেকট্রিক বাইক বানানোর ভিডিও</h4>
-		</div>
-		<div class="row">
-			<div class="col order2" data-ani="fade-up">
-				<iframe style="margin-bottom:20px" width="560" height="315" src="https://www.youtube.com/embed/Wdr04SS0AUY?si=1DYTN_tTwkRtGGW7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-				<iframe width="560" height="315" src="https://www.youtube.com/embed/Hln-jETxPK0?si=8o2qui86eVBYKBFN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-			</div>
-			<div class="col order1" data-ani="fade-up">
-				<p><b>ইলেকট্রিক মোটরসাইকেল বানানোর গল্প:</b> গ্রাজুয়েশন করার সময় মোটরসাইকেল বানানোর ইচ্ছা হয়। এরপরে ঝালাই মেশিন (Welding Machine), Grinder Machine, স্টিল পাইপ, চাকা, মোটর, ব্যাটারি  ইত্যাদি কিনে জীবনের প্রথম ইলেকট্রিক বাইক বানাই। </p>
-				<p>এরপরে বিভিন্নবার বিভিন্ন রকমের বিভিন্ন মডেলের ইলেকট্রিক বাইক বানাই। কখনো Hub Motor কখনো Chain Drive Motor ব্যবহার করে নানানভাবে বানাই। সবগুলির ছবি বা ভিডিও নেওয়া হয়নি।</p>
-				<p>এখনো আমার ইলেকট্রিক বাইক বানিয়ে ব্যবসা করার ইচ্ছা আছে কিন্ত উপযুক্ত অর্থ না থাকায় কিছু করতে পারছিনা। সস্তায় বাংলাদেশের মানুষের জন্য SS Pipe দিয়ে কুল ডিজানের ইলেকট্রিক মোটরসাইকেল বানানোর স্বপ্ন দেখি।</p>
-				<iframe width="560" height="315" src="https://youtube.com/embed/-X0jnOebQ9o?si=x-XNV3yM-vqyfWvu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-			</div>
-		</div>
-		<p style="font-size: 14px; text-align: center;margin-top:15px" data-ani="fade-up"><b><i> এগুলি পরীক্ষামূলক ছিল এবং পরবর্তীতে  এইসব ভেঙে আবার অন্য রমক তৈরি করেছিলাম। বানাতে বানাতে সেই সময়কার ভিডিও এসব । </i></b></p>
 	</div>
 </section>
 
@@ -519,7 +513,7 @@ section {
 				<li data-ani="fade-up" data-delay="500"><img src="ebike-making6.jpg"></li>
 				<li data-ani="fade-up" data-delay="100"><img src="ebike-making7.jpg"></li>
 				<li data-ani="fade-up" data-delay="200"><img src="ebike-making8.jpg"></li>
-				<li data-ani="fade-up" data-delay="300"><img src="ebike-making-riding3.jpg"></li>
+				<li data-ani="fade-up" data-delay="300"><img src="ebike-making-riding3.png"></li>
 				<li data-ani="fade-up" data-delay="400"><img src="ebike-making-riding4.jpg"></li>
 			</ul>
 			<h3 data-ani="fade-up"> ইকেটট্রিক মোটর কন্ট্রোলার ব্যাটারি এবং অন্যান্য যন্ত্রাংশ কেনা  </h3>
@@ -533,11 +527,31 @@ section {
 				<li data-ani="zoom-in"><img src="workshop-1.jpg"></li>
 				<li data-ani="zoom-in" data-delay="200"><img src="workshop-2.jpg"></li>
 			</ul>
-			<h3 data-ani="fade-up">  গরমে অতিষ্ট হয়ে কম্পিউটারের সমস্ত পার্টস মনিটরের পিছনে বেঁধে ঘরের বাইরে ফ্রীলান্সিং করা।  </h3>
+			<!-- <h3 data-ani="fade-up">  গরমে অতিষ্ট হয়ে কম্পিউটারের সমস্ত পার্টস মনিটরের পিছনে বেঁধে ঘরের বাইরে ফ্রীলান্সিং করা।  </h3>
 			<ul>
 				<li data-ani="fade-up"><img src="freelancing1.jpg"></li>
 				<li data-ani="fade-up" data-delay="200"><img src="freelancing2.jpg"></li>
-			</ul>
+			</ul> -->
+
+
+
+
+
+
+
+
+
+
+			<h3 data-ani="fade-up" style="margin: 100px 0; font-size: 50px;">Followings are off-topic</h3>
+
+
+
+
+
+
+
+
+
 			<h3 data-ani="fade-up"> পাশের গ্রামের নদীতে এসব  বাঁধ দেখে আফসোস হয়। এখানে শক্তি আছে কিন্ত ব্যবহার না করার ফলে  শক্তি লস হচ্ছে। </h3>
 			<ul>
 				<!-- <li><img src="dam0.jpg"></li> -->
@@ -545,9 +559,27 @@ section {
 				<li data-ani="fade-up" data-delay="200"><img src="dam2.jpg"></li>
 			</ul>
 
-			<h3 data-ani="fade-up"> আরও অনেক কিছু তৈরির ছবি ছিল কিন্তু আগের হার্ডডিক্স নষ্ট হয়ে গেছে ফলে দেখাতে পারলাম না।  </h3>
 		</div>
-
+		<div>
+			<h4 data-ani="fade-up" style="margin: 20px 0;">পুরাতুন ইলেকট্রিক বাইক বানানোর ভিডিও</h4>
+		</div>
+		<div class="row wrap">
+			<div class="col1" data-ani="fade-up">
+				<p><b>ইলেকট্রিক মোটরসাইকেল বানানোর গল্প:</b> গ্রাজুয়েশন করার সময় মোটরসাইকেল বানানোর ইচ্ছা হয়। এরপরে ঝালাই মেশিন (Welding Machine), Grinder Machine, স্টিল পাইপ, চাকা, মোটর, ব্যাটারি  ইত্যাদি কিনে জীবনের প্রথম ইলেকট্রিক বাইক বানাই। </p>
+				<p>এরপরে বিভিন্নবার বিভিন্ন রকমের বিভিন্ন মডেলের ইলেকট্রিক বাইক বানাই। কখনো Hub Motor কখনো Chain Drive Motor ব্যবহার করে নানানভাবে বানাই। সবগুলির ছবি বা ভিডিও নেওয়া হয়নি।</p>
+				<p>এখনো আমার ইলেকট্রিক বাইক বানিয়ে ব্যবসা করার ইচ্ছা আছে কিন্ত উপযুক্ত অর্থ না থাকায় কিছু করতে পারছিনা। সস্তায় বাংলাদেশের মানুষের জন্য SS Pipe দিয়ে কুল ডিজানের ইলেকট্রিক মোটরসাইকেল বানানোর স্বপ্ন দেখি।</p>
+			</div>
+			<div class="col3" data-ani="fade-up">
+				<iframe style="margin-bottom:20px" width="560" height="315" src="https://www.youtube.com/embed/Wdr04SS0AUY?si=1DYTN_tTwkRtGGW7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+			</div>
+			<div class="col3" data-ani="fade-up">
+				<iframe width="560" height="315" src="https://www.youtube.com/embed/Hln-jETxPK0?si=8o2qui86eVBYKBFN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+			</div>
+			<div class="col3" data-ani="fade-up">
+				<iframe width="560" height="315" src="https://youtube.com/embed/-X0jnOebQ9o?si=x-XNV3yM-vqyfWvu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+			</div>
+		</div>
+		<p style="font-size: 14px; text-align: center;margin-top:15px" data-ani="fade-up"><b><i> এগুলি পরীক্ষামূলক ছিল এবং পরবর্তীতে  এইসব ভেঙে আবার অন্য রমক তৈরি করেছিলাম। বানাতে বানাতে সেই সময়কার ভিডিও এসব । </i></b></p>
 		<div class="row">
 			<div class="col" data-ani="fade-up">
 				<p><b>আমার জলবিদ্যুৎ বানানোর গল্প:</b> বেড়ে উঠেছি বিদ্যুৎহীন এক প্রত্যন্ত গ্রাম অঞ্চল থেকে। যখন ছোট ছিলাম (ক্লাস ৫ অথবা ক্লাস ৬ এ যখন পড়তাম) তখন জমিতে সেচ দেওয়ার পানির ড্রেনে খেলতাম। আমি দেখতাম পানির স্রোত আমার জুতা এবং অন্যান্য জিনিসপত্র ভেসে নিয়ে যেত। আমি জুতা দিয়ে স্রোত আটকাতে চাইলে স্রোত ঠেলে নিয়ে যেত। তখন আমার মাথায় একটা বুদ্ধি আসল যে আমি যদি একটার পর একটা জুতা বা এরকম প্লেট একটা সাফ্টে আটকিয়ে স্রোতে রাখি তাহলে ত এটি ঘুরতে থাকবে কারণ স্রোত প্লেট গুলিকে ঠেলিয়ে নিয়ে যেতে চাইবে। এরপরে বিভিন্ন রকমের এরকম সিস্টেম তৈরি করি যেগুলি স্রোতে ঘুরতে থাকে। </p>
@@ -570,7 +602,7 @@ section {
 			<div class="col order2" data-ani="fade-up">
 				<iframe style="margin-bottom: 20px;" width="560" height="315" src="https://www.youtube.com/embed/ErPyvWpL-z8?si=9LfI-QWU9jF73Kw9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 				<iframe style="margin-bottom: 10px;" width="560" height="315" src="https://www.youtube.com/embed/-3ywQHTpdF4?si=l5gzZWQjB_kEIjII" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-				<p style="font-size: 14px; text-align: center;"><b><i>এই ভিডিওটি ২০১০ সালের Nokia N70 মোবাইল দিয়ে করা 3gp ফরমেট।  </i></b></p>
+				<p style="font-size: 14px; text-align: center;"><b><i> ভিডিওটি ২০১০ সালের Nokia N70 মোবাইল দিয়ে করা 3gp ফরমেট।  </i></b></p>
 			</div>
 			<div class="col order1" data-ani="fade-up">
 				<p><b>বায়ুবিদ্যুৎ বানানোর গল্প:</b> সেই একই বয়সে তালপাতার পাখা বানিয়ে বাতাসে ঘুরতাম। পাটকাঠিতে আটকিয়ে মাটিতে পুতিয়ে রাখতাম। মাঝেমধ্যে পরিত্যক্ত এক্সরে ফিল্ম দিয়ে এই পাখা বানাতাম। </p>
@@ -606,7 +638,7 @@ section {
 	<div class="container">
 		<div class="row">
 			<div class="col" data-ani="fade-up">
-				<p><b>বর্তমান যেসব  চিন্তাভাবনা হয়:</b> নদীনালার বাংলাদেশে বিভিন্ন ছোটখাটো নদী রয়েছে। এসব নদীতে আছে শক্তি (স্রোত)। এমনকি বিভিন্ন নদীতে সরকার ডেম তৈরি করে রেখেছে খরার সময় যাতে পানি আটকে থাকে। এসব ডেম থেকে বিদ্যুৎ তৈরি করা একেবারে সহজ  আমি বুঝিনা সরকার কেন ক্ষুদ্র জলবিদ্যুৎ কেন্দ্র করেনা এসব জায়গায়। সবকিছু ত করাই আছে জাস্ট হাইড্রো টার্বাইন বসলেই হয়ে যায়। এসব নদীতে বছরে অন্তত ৩-৪ মাস স্রোত থাকলে সমখরচের সোলার প্যানেল থেকে এমন মিনি হাইড্রো সিস্টেম বেশি বিদ্যুৎ দিবে। </p>
+				<p><b>বর্তমান যেসব  চিন্তাভাবনা হয়:</b> নদীনালার বাংলাদেশে বিভিন্ন ছোটখাটো নদী রয়েছে। এসব নদীতে আছে শক্তি (স্রোত)। এমনকি বিভিন্ন নদীতে সরকার ডেম তৈরি করে রেখেছে খরার সময় যাতে পানি আটকে থাকে। এসব ডেম থেকে বিদ্যুৎ তৈরি করা একেবারে সহজ। সবকিছু করাই আছে জাস্ট হাইড্রো টার্বাইন বসলেই হয়ে যায়। এসব নদীতে বছরে অন্তত ৩-৪ মাস স্রোত থাকলে সমখরচের সোলার প্যানেল থেকে এমন মিনি হাইড্রো সিস্টেম বেশি বিদ্যুৎ দিবে বলে আমি মনে করি। </p>
 				<p>অবশ্য পানি থেকে বিদ্যুৎ তৈরি করার জন্য বিভিন্ন রকমের টার্বাইন এবং সিস্টেম  বানানো যায়। </p>
 				<p>বছরে চারমাস স্রোত থাকলেও এসব ডেমে জলবিদ্যুৎ করা সোলার প্যানেল থেকে  লাভজনক। কারণ সোলার প্যানেল ২৪ ঘন্টায় ৮ ঘন্টা বিদ্যুৎ দিলে উভয় ক্ষেত্রে সেম ইফিসিয়েন্সি হয়। কিন্ত সোলার প্যানেল শীতকালে এবং মেঘলা আকাশের সময় ভালো বিদ্যুৎ দিতে পারবেনা ফলে এর ইফিসিয়েন্সি আরও কমে যাবে। তাছাড়া নদীর ডেম গুলি তৈরি  করাই আছে। জাস্ট হাইড্রো জেনারেটর বসলেই হয়ে যায়। </p>
 				<p>এছাড়া মন্থর স্রোত যুক্ত নদী থেকেও এক ধরণের বিশেষ টার্বাইন বানিয়ে বিদ্যুৎ তৈরি করা সম্ভব। সে হিসেবে বাংলাদেশের সমস্ত নদী থেকে বিদ্যুৎ পাওয়া সম্ভব। </p>
